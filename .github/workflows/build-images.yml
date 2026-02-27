@@ -166,7 +166,7 @@ jobs:
           if [ "${{ matrix.base_image_os }}" = "almalinux" ]; then
             BASE_IMAGE_TAG="9"
           else
-            BASE_IMAGE_TAG="latest"
+            BASE_IMAGE_TAG="bookworm"
           fi
           echo "Building with ${{ matrix.base_image_os }}:${BASE_IMAGE_TAG}"
 
